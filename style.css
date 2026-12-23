@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 720px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+    background-color: lightgray;
+}
+
+h1 {
+    text-align: center;
+    text-decoration: underline;
+    color: orange;
+}
+
+form {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+input,
+button {
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.card {
+    flex: 1 1 200px;
+    border: 2px solid orange;
+    border-radius: 8px;
+    padding: 1rem;
+    background-color: white;
+}
+
+scp -P 50222 -r . np03cs4a250250@fullstack.heraldcollege.edu.np:~/exam/
